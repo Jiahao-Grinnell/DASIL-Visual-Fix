@@ -1,46 +1,46 @@
 Project Title,Project Link,Variable,Label,Description,Use
-Pay by Region,https://dasil.sites.grinn.edu/pay-by-region/,REGION,Region,Geographic region of respondent,Compare pay across regions
-Income by Region, Race, and Gender,https://dasil.sites.grinn.edu/income-by-region-race-gender/,REGION,Region,Geographic region of respondent,Analyze income disparities by region, race, and gender
-Income by Region, Race, and Gender,https://dasil.sites.grinn.edu/income-by-region-race-gender/,RACE,Race,Racial category of respondent,Analyze income disparities by region, race, and gender
-Income by Region, Race, and Gender,https://dasil.sites.grinn.edu/income-by-region-race-gender/,SEX,Gender,Gender of respondent,Analyze income disparities by region, race, and gender
-Income by Region and Race,https://dasil.sites.grinn.edu/income-by-region-race/,REGION,Region,Geographic region of respondent,Compare regional income trends
-Income by Region and Race,https://dasil.sites.grinn.edu/income-by-region-race/,RACE,Race,Racial category of respondent,Compare regional income trends
-Pay by Gender, Age, and Race,https://dasil.sites.grinn.edu/pay-by-gender-age-race/,SEX,Gender,Gender of respondent,Examine pay differences by gender, age, and race
-Pay by Gender, Age, and Race,https://dasil.sites.grinn.edu/pay-by-gender-age-race/,AGE,Age,Age of respondent,Examine pay differences by gender, age, and race
-Pay by Gender, Age, and Race,https://dasil.sites.grinn.edu/pay-by-gender-age-race/,RACE,Race,Racial category of respondent,Examine pay differences by gender, age, and race
-Income by Marital Status, Race, and Gender,https://dasil.sites.grinn.edu/income-by-marital-status-race-gender/,MARST,Marital Status,Marital status of respondent,Analyze income by marital status, race, and gender
-Income by Marital Status, Race, and Gender,https://dasil.sites.grinn.edu/income-by-marital-status-race-gender/,SEX,Gender,Gender of respondent,Analyze income by marital status, race, and gender
-Income by Marital Status, Race, and Gender,https://dasil.sites.grinn.edu/income-by-marital-status-race-gender/,RACE,Race,Racial category of respondent,Analyze income by marital status, race, and gender
-Pay Stratification by Age,https://dasil.sites.grinn.edu/pay-stratification-by-age/,AGE,Age,Age of respondent,Study income distribution across age
-Pay Stratification by Age,https://dasil.sites.grinn.edu/pay-stratification-by-age/,SEX,Gender,Gender of respondent,Study income distribution across age
-Pay Stratification by Age,https://dasil.sites.grinn.edu/pay-stratification-by-age/,RACE,Race,Racial category of respondent,Study income distribution across age
-Mean Income by Age, Race, and Gender,https://dasil.sites.grinn.edu/mean-income-by-age-race-gender/,AGE,Age,Age of respondent,Track mean income trends by age, race, and gender
-Mean Income by Age, Race, and Gender,https://dasil.sites.grinn.edu/mean-income-by-age-race-gender/,SEX,Gender,Gender of respondent,Track mean income trends by age, race, and gender
-Mean Income by Age, Race, and Gender,https://dasil.sites.grinn.edu/mean-income-by-age-race-gender/,RACE,Race,Racial category of respondent,Track mean income trends by age, race, and gender
-Pay by Race and Gender,https://dasil.sites.grinn.edu/pay-by-race-gender/,RACE,Race,Racial category of respondent,Analyze pay by race and gender
-Pay by Race and Gender,https://dasil.sites.grinn.edu/pay-by-race-gender/,SEX,Gender,Gender of respondent,Analyze pay by race and gender
-Pay by Race and Gender,https://dasil.sites.grinn.edu/pay-by-race-gender/,WKSTAT,Work Status,Full-time or part-time employment,Analyze pay by race and gender
-Annual Hours Worked by Gender and Income Bracket,https://dasil.sites.grinn.edu/annual-hours-worked-gender-income/,SEX,Gender,Gender of respondent,Study work hours across income brackets
-Annual Hours Worked by Gender and Income Bracket,https://dasil.sites.grinn.edu/annual-hours-worked-gender-income/,INCTOT,Total personal income,Total personal income,Study work hours across income brackets
-Annual Hours Worked by Gender and Income Bracket,https://dasil.sites.grinn.edu/annual-hours-worked-gender-income/,AGE,Age,Age of respondent,Study work hours across income brackets
-Hourly Wages by Education and Gender,https://dasil.sites.grinn.edu/hourly-wages-education-gender/,EDUC,Education,Education level of respondent,Compare wages by education and gender
-Hourly Wages by Education and Gender,https://dasil.sites.grinn.edu/hourly-wages-education-gender/,SEX,Gender,Gender of respondent,Compare wages by education and gender
-Income by Education and Gender,https://dasil.sites.grinn.edu/income-by-education-gender/,EDUC,Education,Education level of respondent,Analyze income trends by education and gender
-Income by Education and Gender,https://dasil.sites.grinn.edu/income-by-education-gender/,SEX,Gender,Gender of respondent,Analyze income trends by education and gender
-Pay by Occupation (1982-2001),https://dasil.sites.grinn.edu/pay-by-occupation-1982-2001/,OCC,Occupation,Occupation of respondent,Examine pay by occupation, gender, and work status
-Pay by Occupation (1982-2001),https://dasil.sites.grinn.edu/pay-by-occupation-1982-2001/,SEX,Gender,Gender of respondent,Examine pay by occupation, gender, and work status
-Pay by Occupation (1982-2001),https://dasil.sites.grinn.edu/pay-by-occupation-1982-2001/,WKSTAT,Work Status,Full-time or part-time employment,Examine pay by occupation, gender, and work status
-Pay by Occupation (2002-2013),https://dasil.sites.grinn.edu/pay-by-occupation-2002-2013/,OCC,Occupation,Occupation of respondent,Analyze median pay by occupation, gender, and work status
-Pay by Occupation (2002-2013),https://dasil.sites.grinn.edu/pay-by-occupation-2002-2013/,SEX,Gender,Gender of respondent,Analyze median pay by occupation, gender, and work status
-Pay by Occupation (2002-2013),https://dasil.sites.grinn.edu/pay-by-occupation-2002-2013/,WKSTAT,Work Status,Full-time or year-round employment,Analyze median pay by occupation, gender, and work status
-Gini Index by Race,https://dasil.sites.grinn.edu/gini-index-race/,RACE,Race,Racial category of respondent,Measure income inequality by race
-Annual Wages at Certain Percentiles,https://dasil.sites.grinn.edu/annual-wages-at-percentiles/,INCTOT,Total personal income,Total personal income,Track annual wage trends at specific percentiles
-Income by Percentage,https://dasil.sites.grinn.edu/income-by-percentage/,INCTOT,Total personal income,Total personal income,Analyze income distribution by percentile
-Income by Percentage,https://dasil.sites.grinn.edu/income-by-percentage/,FTOTVAL,Total family income,Total family income,Analyze income distribution by percentile
-Income Shares by Earning Percentage,https://dasil.sites.grinn.edu/income-shares-earning-percentage/,INCTOT,Total personal income,Total personal income,Track income shares for top earners
-Income Shares by Earning Percentage,https://dasil.sites.grinn.edu/income-shares-earning-percentage/,FTOTVAL,Total family income,Total family income,Track income shares for top earners
-Income Shares by Income Group,https://dasil.sites.grinn.edu/income-shares-income-group/,FTOTVAL,Total family income,Total family income,Analyze income shares by quintile
-Income Shares by Income Group,https://dasil.sites.grinn.edu/income-shares-income-group/,INCTOT,Total personal income,Total personal income,Analyze income shares by quintile
-Minimum Hourly Wages Over Time,https://dasil.sites.grinn.edu/minimum-hourly-wages/,MWAGE,Minimum Wage,Minimum hourly wage,Track changes in minimum wage over time
-Mean Household Income by Quintile and Race,https://dasil.sites.grinn.edu/mean-household-income-quintile-race/,FTOTVAL,Total family income,Total family income,Analyze mean household income by quintile and race
-Mean Household Income by Quintile and Race,https://dasil.sites.grinn.edu/mean-household-income-quintile-race/,RACE,Race,Racial category of respondent,Analyze mean household income by quintile and race
+"Pay by Region",https://dasil.sites.grinn.edu/pay-by-region/,REGION,Region,Geographic region of respondent,Compare pay across regions
+"Income by Region, Race, and Gender",https://dasil.sites.grinn.edu/income-by-region-race-gender/,REGION,Region,Geographic region of respondent,Analyze income disparities by region, race, and gender
+"Income by Region, Race, and Gender",https://dasil.sites.grinn.edu/income-by-region-race-gender/,RACE,Race,Racial category of respondent,Analyze income disparities by region, race, and gender
+"Income by Region, Race, and Gender",https://dasil.sites.grinn.edu/income-by-region-race-gender/,SEX,Gender,Gender of respondent,Analyze income disparities by region, race, and gender
+"Income by Region and Race",https://dasil.sites.grinn.edu/income-by-region-race/,REGION,Region,Geographic region of respondent,Compare regional income trends
+"Income by Region and Race",https://dasil.sites.grinn.edu/income-by-region-race/,RACE,Race,Racial category of respondent,Compare regional income trends
+"Pay by Gender, Age, and Race",https://dasil.sites.grinn.edu/pay-by-gender-age-race/,SEX,Gender,Gender of respondent,Examine pay differences by gender, age, and race
+"Pay by Gender, Age, and Race",https://dasil.sites.grinn.edu/pay-by-gender-age-race/,AGE,Age,Age of respondent,Examine pay differences by gender, age, and race
+"Pay by Gender, Age, and Race",https://dasil.sites.grinn.edu/pay-by-gender-age-race/,RACE,Race,Racial category of respondent,Examine pay differences by gender, age, and race
+"Income by Marital Status, Race, and Gender",https://dasil.sites.grinn.edu/income-by-marital-status-race-gender/,MARST,Marital Status,Marital status of respondent,Analyze income by marital status, race, and gender
+"Income by Marital Status, Race, and Gender",https://dasil.sites.grinn.edu/income-by-marital-status-race-gender/,SEX,Gender,Gender of respondent,Analyze income by marital status, race, and gender
+"Income by Marital Status, Race, and Gender",https://dasil.sites.grinn.edu/income-by-marital-status-race-gender/,RACE,Race,Racial category of respondent,Analyze income by marital status, race, and gender
+"Pay Stratification by Age",https://dasil.sites.grinn.edu/pay-stratification-by-age/,AGE,Age,Age of respondent,Study income distribution across age
+"Pay Stratification by Age",https://dasil.sites.grinn.edu/pay-stratification-by-age/,SEX,Gender,Gender of respondent,Study income distribution across age
+"Pay Stratification by Age",https://dasil.sites.grinn.edu/pay-stratification-by-age/,RACE,Race,Racial category of respondent,Study income distribution across age
+"Mean Income by Age, Race, and Gender",https://dasil.sites.grinn.edu/mean-income-by-age-race-gender/,AGE,Age,Age of respondent,Track mean income trends by age, race, and gender
+"Mean Income by Age, Race, and Gender",https://dasil.sites.grinn.edu/mean-income-by-age-race-gender/,SEX,Gender,Gender of respondent,Track mean income trends by age, race, and gender
+"Mean Income by Age, Race, and Gender",https://dasil.sites.grinn.edu/mean-income-by-age-race-gender/,RACE,Race,Racial category of respondent,Track mean income trends by age, race, and gender
+"Pay by Race and Gender",https://dasil.sites.grinn.edu/pay-by-race-gender/,RACE,Race,Racial category of respondent,Analyze pay by race and gender
+"Pay by Race and Gender",https://dasil.sites.grinn.edu/pay-by-race-gender/,SEX,Gender,Gender of respondent,Analyze pay by race and gender
+"Pay by Race and Gender",https://dasil.sites.grinn.edu/pay-by-race-gender/,WKSTAT,Work Status,Full-time or part-time employment,Analyze pay by race and gender
+"Annual Hours Worked by Gender and Income Bracket",https://dasil.sites.grinn.edu/annual-hours-worked-gender-income/,SEX,Gender,Gender of respondent,Study work hours across income brackets
+"Annual Hours Worked by Gender and Income Bracket",https://dasil.sites.grinn.edu/annual-hours-worked-gender-income/,INCTOT,Total personal income,Total personal income,Study work hours across income brackets
+"Annual Hours Worked by Gender and Income Bracket",https://dasil.sites.grinn.edu/annual-hours-worked-gender-income/,AGE,Age,Age of respondent,Study work hours across income brackets
+"Hourly Wages by Education and Gender",https://dasil.sites.grinn.edu/hourly-wages-education-gender/,EDUC,Education,Education level of respondent,Compare wages by education and gender
+"Hourly Wages by Education and Gender",https://dasil.sites.grinn.edu/hourly-wages-education-gender/,SEX,Gender,Gender of respondent,Compare wages by education and gender
+"Income by Education and Gender",https://dasil.sites.grinn.edu/income-by-education-gender/,EDUC,Education,Education level of respondent,Analyze income trends by education and gender
+"Income by Education and Gender",https://dasil.sites.grinn.edu/income-by-education-gender/,SEX,Gender,Gender of respondent,Analyze income trends by education and gender
+"Pay by Occupation (1982-2001)",https://dasil.sites.grinn.edu/pay-by-occupation-1982-2001/,OCC,Occupation,Occupation of respondent,Examine pay by occupation, gender, and work status
+"Pay by Occupation (1982-2001)",https://dasil.sites.grinn.edu/pay-by-occupation-1982-2001/,SEX,Gender,Gender of respondent,Examine pay by occupation, gender, and work status
+"Pay by Occupation (1982-2001)",https://dasil.sites.grinn.edu/pay-by-occupation-1982-2001/,WKSTAT,Work Status,Full-time or part-time employment,Examine pay by occupation, gender, and work status
+"Pay by Occupation (2002-2013)",https://dasil.sites.grinn.edu/pay-by-occupation-2002-2013/,OCC,Occupation,Occupation of respondent,Analyze median pay by occupation, gender, and work status
+"Pay by Occupation (2002-2013)",https://dasil.sites.grinn.edu/pay-by-occupation-2002-2013/,SEX,Gender,Gender of respondent,Analyze median pay by occupation, gender, and work status
+"Pay by Occupation (2002-2013)",https://dasil.sites.grinn.edu/pay-by-occupation-2002-2013/,WKSTAT,Work Status,Full-time or year-round employment,Analyze median pay by occupation, gender, and work status
+"Gini Index by Race",https://dasil.sites.grinn.edu/gini-index-race/,RACE,Race,Racial category of respondent,Measure income inequality by race
+"Annual Wages at Certain Percentiles",https://dasil.sites.grinn.edu/annual-wages-at-percentiles/,INCTOT,Total personal income,Total personal income,Track annual wage trends at specific percentiles
+"Income by Percentage",https://dasil.sites.grinn.edu/income-by-percentage/,INCTOT,Total personal income,Total personal income,Analyze income distribution by percentile
+"Income by Percentage",https://dasil.sites.grinn.edu/income-by-percentage/,FTOTVAL,Total family income,Total family income,Analyze income distribution by percentile
+"Income Shares by Earning Percentage",https://dasil.sites.grinn.edu/income-shares-earning-percentage/,INCTOT,Total personal income,Total personal income,Track income shares for top earners
+"Income Shares by Earning Percentage",https://dasil.sites.grinn.edu/income-shares-earning-percentage/,FTOTVAL,Total family income,Total family income,Track income shares for top earners
+"Income Shares by Income Group",https://dasil.sites.grinn.edu/income-shares-income-group/,FTOTVAL,Total family income,Total family income,Analyze income shares by quintile
+"Income Shares by Income Group",https://dasil.sites.grinn.edu/income-shares-income-group/,INCTOT,Total personal income,Total personal income,Analyze income shares by quintile
+"Minimum Hourly Wages Over Time",https://dasil.sites.grinn.edu/minimum-hourly-wages/,MWAGE,Minimum Wage,Minimum hourly wage,Track changes in minimum wage over time
+"Mean Household Income by Quintile and Race",https://dasil.sites.grinn.edu/mean-household-income-quintile-race/,FTOTVAL,Total family income,Total family income,Analyze mean household income by quintile and race
+"Mean Household Income by Quintile and Race",https://dasil.sites.grinn.edu/mean-household-income-quintile-race/,RACE,Race,Racial category of respondent,Analyze mean household income by quintile and race
