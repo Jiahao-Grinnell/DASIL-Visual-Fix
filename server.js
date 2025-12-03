@@ -1,3 +1,6 @@
+// CSV Parser Backend with Express and csv-parser
+// Install dependencies: npm install express csv-parser multer
+
 const express = require('express');
 const fs = require('fs');
 const csv = require('csv-parser');
@@ -7,11 +10,13 @@ const path = require('path');
 const app = express();
 const PORT = 3000;
 
-// config multer for file uploads
+// Configure multer for file uploads
 const upload = multer({ dest: 'uploads/' });
+
+// Middleware
 app.use(express.json());
 
-// parse CSV file and filter by specified columns
+// Parse CSV file and filter by specified columns
 function parseCSV(filePath, columns = []) {
     return new Promise((resolve, reject) => {
         const results = [];
@@ -19,6 +24,7 @@ function parseCSV(filePath, columns = []) {
         fs.createReadStream(filePath)
             .pipe(csv())
             .on('data', (row) => {
+                // If columns specified, filter the data
                 if (columns.length > 0) {
                     const filteredRow = {};
                     columns.forEach(col => {
@@ -28,6 +34,7 @@ function parseCSV(filePath, columns = []) {
                     });
                     results.push(filteredRow);
                 } else {
+                    // Return all columns
                     results.push(row);
                 }
             })
@@ -73,8 +80,12 @@ app.post('/upload-csv', upload.single('file'), async (req, res) => {
             return res.status(400).json({ error: 'No file uploaded' });
         }
 
+        // Get columns from query or body
         const columns = req.body.columns ? JSON.parse(req.body.columns) : [];
+
         const data = await parseCSV(req.file.path, columns);
+
+        // Clean up uploaded file
         fs.unlinkSync(req.file.path);
 
         res.json({
@@ -83,6 +94,7 @@ app.post('/upload-csv', upload.single('file'), async (req, res) => {
             data: data
         });
     } catch (error) {
+        // Clean up file on error
         if (req.file) {
             fs.unlinkSync(req.file.path);
         }
@@ -109,6 +121,111 @@ app.post('/get-columns', async (req, res) => {
         });
 
         res.json({ success: true, columns });
+    } catch (error) {
+        res.status(500).json({ error: error.message });
+    }
+});
+
+// Route 4: Get dataset information (columns, row count, file size, etc.)
+app.post('/dataset-info', async (req, res) => {
+    try {
+        const { filePath } = req.body;
+
+        if (!filePath) {
+            return res.status(400).json({ error: 'File path is required' });
+        }
+
+        if (!fs.existsSync(filePath)) {
+            return res.status(404).json({ error: 'File not found' });
+        }
+
+        // Get file stats
+        const stats = fs.statSync(filePath);
+        const fileSizeInBytes = stats.size;
+        const fileSizeInKB = (fileSizeInBytes / 1024).toFixed(2);
+        const fileSizeInMB = (fileSizeInBytes / (1024 * 1024)).toFixed(2);
+
+        // Parse CSV to get columns and row count
+        const info = await new Promise((resolve, reject) => {
+            let columns = [];
+            let rowCount = 0;
+            const columnTypes = {};
+            const sampleData = [];
+
+            fs.createReadStream(filePath)
+                .pipe(csv())
+                .on('headers', (headers) => {
+                    columns = headers;
+                    // Initialize type tracking
+                    headers.forEach(col => {
+                        columnTypes[col] = { hasNumbers: true, hasText: false, nullCount: 0 };
+                    });
+                })
+                .on('data', (row) => {
+                    rowCount++;
+
+                    // Collect sample data (first 3 rows)
+                    if (rowCount <= 3) {
+                        sampleData.push(row);
+                    }
+
+                    // Analyze column types
+                    columns.forEach(col => {
+                        const value = row[col];
+                        if (!value || value.trim() === '') {
+                            columnTypes[col].nullCount++;
+                        } else {
+                            if (isNaN(value)) {
+                                columnTypes[col].hasNumbers = false;
+                                columnTypes[col].hasText = true;
+                            }
+                        }
+                    });
+                })
+                .on('end', () => {
+                    // Determine column types
+                    const columnInfo = columns.map(col => {
+                        const info = columnTypes[col];
+                        let type = 'text';
+                        if (info.hasNumbers && !info.hasText) {
+                            type = 'numeric';
+                        } else if (!info.hasNumbers && !info.hasText) {
+                            type = 'empty';
+                        }
+
+                        return {
+                            name: col,
+                            type: type,
+                            nullCount: info.nullCount,
+                            nullPercentage: ((info.nullCount / rowCount) * 100).toFixed(2) + '%'
+                        };
+                    });
+
+                    resolve({
+                        columns: columnInfo,
+                        rowCount,
+                        sampleData
+                    });
+                })
+                .on('error', reject);
+        });
+
+        res.json({
+            success: true,
+            fileName: path.basename(filePath),
+            filePath: filePath,
+            fileSize: {
+                bytes: fileSizeInBytes,
+                kb: fileSizeInKB + ' KB',
+                mb: fileSizeInMB + ' MB'
+            },
+            totalRows: info.rowCount,
+            totalColumns: info.columns.length,
+            columns: info.columns,
+            sampleData: info.sampleData,
+            createdAt: stats.birthtime,
+            modifiedAt: stats.mtime
+        });
     } catch (error) {
         res.status(500).json({ error: error.message });
     }
